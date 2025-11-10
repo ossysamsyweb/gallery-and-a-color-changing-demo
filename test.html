@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery & Workshop Demo</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <header>
+    <h1>Gallery & Workshop Demo</h1>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="gallery">
+  <h2>Gallery</h2>
+
+  <div class="gallery-grid">
+    <!-- 1 -->
+    <div class="gallery-item" data-title="Football" data-description="Foul committed during football match resulting in a free kick.">
+      <img src="images/DPlayer.png" alt="Football pitch" width="480" height="280">
+    </div>
+
+    <!-- 2 -->
+    <div class="gallery-item" data-title="Beach" data-description="Nice light on a night view.">
+      <img src="images/digital lght.jpg" alt="Digital light on beach" width="480" height="280">
+    </div>
+
+    <!-- 3 -->
+    <div class="gallery-item" data-title="Inside Life" data-description="Inside life scenario of selfish humans.">
+      <img src="images/gle.jpeg" alt="Boat with hole and sarcastic humans" width="480" height="280">
+    </div>
+
+    <!-- 4 -->
+    <div class="gallery-item" data-title="Work" data-description="Inside life scenario of selfish humans.">
+      <img src="images/work.jpg" alt="People at work" width="480" height="280">
+    </div>
+
+    <!-- 5 -->
+    <div class="gallery-item" data-title="Boat Trouble" data-description="Boat with hole and sarcastic humans.">
+      <img src="images/hole boat.jpeg" alt="Boat with hole and sarcastic humans" width="480" height="280">
+    </div>
+
+    <!-- 6 -->
+    <div class="gallery-item" data-title="Laptop Life" data-description="Inside life scenario of selfish humans.">
+      <img src="images/LAPTOPIMAGE.jpg" alt="Laptop and workspace" width="480" height="280">
+    </div>
+
+    <!-- 7 -->
+    <div class="gallery-item" data-title="Boat Trouble" data-description="Boat with hole and sarcastic humans.">
+      <img src="images/announce.webp" alt="Boat with hole and sarcastic humans" width="480" height="280">
+    </div>
+
+    <!-- 8 -->
+    <div class="gallery-item" data-title="Laptop Life" data-description="Inside life scenario of selfish humans.">
+      <img src="images/waves.jpg" alt="Laptop and workspace" width="480" height="280">
+    </div>
+  </div>
+</section>
+
+
+  <!-- Modal for Gallery -->
+  <div class="modal" id="modal">
+    <span class="close">&times;</span>
+    <img class="modal-img" id="modalImg" src="" alt="">
+    <h3 id="modalTitle"></h3>
+    <p id="modalDesc"></p>
+  </div>
+
+  <!-- Workshop Section -->
+  <section class="workshop">
+    <h2>Demo</h2>
+    <p>Click the button to change the background color of the workshop box:</p>
+    <div class="demo-box" id="demoBox">Workshop Demo Box</div>
+    <button id="colorBtn">Change Color</button>
+  </section>
+
+  <!-- Footer -->
+<footer id="contact" class="footer">
+  <div class="footer-container">
+    <div class="footer-col">
+      <p>© <span id="year"></span> Ossysamson</p>
+    </div>
+
+    <div class="footer-col">
+      <h3>Workshop</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+  <script src="test.js"></script>
+</body>
+</html>
